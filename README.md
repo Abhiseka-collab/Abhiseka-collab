@@ -139,6 +139,10 @@ I believe that combining biological knowledge with computational thinking will p
 
 I'm always interested in connecting with researchers, developers, scientists and technology enthusiasts working across life sciences and computational technologies.
 
+### Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_PROFILE_URL)
+
 **GitHub:** Abhiseka-collab
 
 ---
