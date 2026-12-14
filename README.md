@@ -1,16 +1,101 @@
-## Hi there 👋
+# Hi, I'm Abhisek 👋
 
-<!--
-**Abhiseka-collab/Abhiseka-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Pharmaceutical Sciences | Computational Biology | Bioinformatics | AI & Software Development
 
-Here are some ideas to get you started:
+I'm interested in exploring the intersection of biological sciences and computational technologies, with a focus on developing practical solutions for scientific and biomedical challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+With an academic background in Pharmaceutical Sciences, I'm expanding my knowledge across molecular biology, genetics, biotechnology, computational biology and software development.
+
+My goal is to combine scientific understanding with programming and emerging technologies to develop meaningful research-oriented applications.
+
+---
+
+## 🧬 About Me
+
+- 🎓 Academic background in Pharmaceutical Sciences (B.Pharm).
+- 🔬 Interested in Molecular Biology, Genetics and Biotechnology.
+- 🧬 Exploring Computational Biology, Genomics and Bioinformatics.
+- 💻 Developing applications and research prototypes using Python.
+- 🤖 Interested in Artificial Intelligence and Machine Learning applications in Life Sciences.
+- 🚀 Passionate about interdisciplinary research and technology-driven innovation.
+
+---
+
+## 🔭 Current Focus
+
+- Developing **GENEPREDICT**, a genetics-oriented computational research prototype.
+- Exploring Mendelian inheritance, genetic variants and biological data interpretation.
+- Strengthening programming and software development skills.
+- Learning computational approaches for genomics and bioinformatics.
+- Exploring the applications of AI in biomedical and biological research.
+
+---
+
+## 🛠️ Technical Skills & Technologies
+
+**Programming & Development**
+- Python
+- TypeScript
+- Git & GitHub
+- Visual Studio Code
+
+**Scientific Domains**
+- Pharmaceutical Sciences
+- Molecular Biology
+- Genetics
+- Biotechnology
+- Computational Biology
+- Bioinformatics
+
+**Emerging Areas**
+- Artificial Intelligence
+- Machine Learning
+- Genomics
+- Biological Data Analysis
+
+---
+
+## 🚀 Featured Projects
+
+### 🧬 GENEPREDICT
+A non-clinical educational and research prototype exploring deterministic Mendelian genetics, synthetic variant quality control and structured reporting using Python.
+
+**Technologies:** Python
+
+### 🌐 Nexus Store
+A web development project focused on building a modern digital application.
+
+**Technologies:** TypeScript
+
+---
+
+## 🎯 Research & Development Interests
+
+- Computational Genomics
+- Genetic Variation and Inheritance
+- Next-Generation Sequencing (NGS)
+- Molecular Biology
+- Biomedical Technology
+- AI-driven Biological Data Analysis
+- Scientific Software Development
+
+---
+
+## 🌱 My Long-Term Vision
+
+I aim to develop interdisciplinary expertise at the intersection of life sciences, computational biology and technology.
+
+I'm particularly interested in building computational tools that can support biological research, improve scientific data interpretation and contribute to advancements in biotechnology and biomedical sciences.
+
+I believe that combining biological knowledge with computational thinking will play an increasingly important role in the future of scientific discovery.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with researchers, developers, scientists and technology enthusiasts working across life sciences and computational technologies.
+
+**GitHub:** Abhiseka-collab
+
+---
+*Learning, researching and building at the intersection of science and technology.*
