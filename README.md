@@ -33,13 +33,23 @@ My goal is to combine scientific understanding with programming and emerging tec
 
 ## 🛠️ Technical Skills & Technologies
 
-**Programming & Development**
-- Python
-- TypeScript
-- Git & GitHub
-- Visual Studio Code
+### Programming Languages
 
-**Scientific Domains**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
+
+### Development Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+### Scientific Domains
+
 - Pharmaceutical Sciences
 - Molecular Biology
 - Genetics
@@ -47,13 +57,12 @@ My goal is to combine scientific understanding with programming and emerging tec
 - Computational Biology
 - Bioinformatics
 
-**Emerging Areas**
+### Emerging Technologies
+
 - Artificial Intelligence
 - Machine Learning
 - Genomics
 - Biological Data Analysis
-
----
 
 ## 🚀 Featured Projects
 
