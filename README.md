@@ -66,15 +66,33 @@ My goal is to combine scientific understanding with programming and emerging tec
 
 ## 🚀 Featured Projects
 
-### 🧬 GENEPREDICT
-A non-clinical educational and research prototype exploring deterministic Mendelian genetics, synthetic variant quality control and structured reporting using Python.
+<table>
+<tr>
+<td width="50%">
 
-**Technologies:** Python
+### 🧬 GENEPREDICT
+
+A non-clinical educational and research prototype exploring deterministic Mendelian genetics, synthetic variant quality control and structured reporting.
+
+**Technology:** Python
+
+[View Repository](https://github.com/Abhiseka-collab/GENEPREDICT)
+
+</td>
+
+<td width="50%">
 
 ### 🌐 Nexus Store
+
 A web development project focused on building a modern digital application.
 
-**Technologies:** TypeScript
+**Technology:** TypeScript
+
+[View Repository](https://github.com/Abhiseka-collab/nexus-store)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -99,6 +117,23 @@ I'm particularly interested in building computational tools that can support bio
 I believe that combining biological knowledge with computational thinking will play an increasingly important role in the future of scientific discovery.
 
 ---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Abhiseka-collab&show_icons=true&theme=tokyonight&hide_border=true"
+    height="170"
+  />
+
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiseka-collab&layout=compact&theme=tokyonight&hide_border=true"
+    height="170"
+  />
+</p>
+
+---
+
 
 ## 🤝 Let's Connect
 
